@@ -1,0 +1,76 @@
+<h2>Qual estilo de tela de login você prefere?</h2>
+<p class="subtitle">A tela de entrada define a primeira impressão da plataforma Shield AI</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="split" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="display:flex;height:180px;background:#0a0e1a;border-radius:8px;overflow:hidden;border:1px solid #1e2a3a">
+        <!-- Left panel -->
+        <div style="width:50%;background:linear-gradient(135deg,#0d1b2e,#0a1628);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;border-right:1px solid #1e2a3a">
+          <div style="width:36px;height:36px;background:rgba(0,212,200,0.15);border-radius:8px;display:flex;align-items:center;justify-content:center">
+            <div style="width:16px;height:16px;border:2px solid #00d4c8;border-radius:3px"></div>
+          </div>
+          <div style="color:#00d4c8;font-size:11px;font-weight:700;letter-spacing:2px">SHIELD AI</div>
+          <div style="color:#4a6080;font-size:9px;text-align:center;line-height:1.5">Proteção inteligente<br>contra chargebacks</div>
+          <div style="margin-top:8px;display:flex;flex-direction:column;gap:4px;width:80%">
+            <div style="height:3px;background:rgba(0,212,200,0.4);border-radius:2px"></div>
+            <div style="height:3px;background:rgba(0,212,200,0.2);border-radius:2px;width:70%"></div>
+            <div style="height:3px;background:rgba(0,212,200,0.1);border-radius:2px;width:50%"></div>
+          </div>
+        </div>
+        <!-- Right panel - form -->
+        <div style="width:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px">
+          <div style="color:#c8d8e8;font-size:10px;font-weight:600">Entrar</div>
+          <div style="width:90%;height:20px;background:#111c2d;border:1px solid #1e3050;border-radius:4px"></div>
+          <div style="width:90%;height:20px;background:#111c2d;border:1px solid #1e3050;border-radius:4px"></div>
+          <div style="width:90%;height:20px;background:linear-gradient(90deg,#00d4c8,#7c5cbf);border-radius:4px;margin-top:4px"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Split Screen</h3>
+      <p>Metade com branding/visual e metade com formulário. Elegante e profissional.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="centered" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="height:180px;background:radial-gradient(ellipse at center, #0d1b2e 0%, #060a14 100%);border-radius:8px;overflow:hidden;border:1px solid #1e2a3a;display:flex;align-items:center;justify-content:center;position:relative">
+        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:120px;height:120px;border-radius:50%;background:rgba(0,212,200,0.04);border:1px solid rgba(0,212,200,0.1)"></div>
+        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80px;height:80px;border-radius:50%;background:rgba(0,212,200,0.06);border:1px solid rgba(0,212,200,0.15)"></div>
+        <div style="z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;width:60%">
+          <div style="width:28px;height:28px;background:rgba(0,212,200,0.15);border-radius:6px;border:1px solid rgba(0,212,200,0.3)"></div>
+          <div style="color:#00d4c8;font-size:10px;font-weight:700;letter-spacing:2px">SHIELD AI</div>
+          <div style="width:100%;height:16px;background:#111c2d;border:1px solid #1e3050;border-radius:3px;margin-top:4px"></div>
+          <div style="width:100%;height:16px;background:#111c2d;border:1px solid #1e3050;border-radius:3px"></div>
+          <div style="width:100%;height:16px;background:linear-gradient(90deg,#00d4c8,#7c5cbf);border-radius:3px"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Centralizado + Glow</h3>
+      <p>Card central com efeito de brilho radial. Visual tech/cybersegurança moderno.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="minimal" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="height:180px;background:#080c14;border-radius:8px;overflow:hidden;border:1px solid #1e2a3a;display:flex;align-items:center;justify-content:center">
+        <div style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:65%">
+          <div style="color:#4a6080;font-size:8px;letter-spacing:3px;text-transform:uppercase">Chargeback Shield</div>
+          <div style="color:#c8d8e8;font-size:13px;font-weight:700">Bem-vindo de volta</div>
+          <div style="color:#4a6080;font-size:9px">Entre para acessar o painel</div>
+          <div style="width:100%;height:18px;background:#111c2d;border:1px solid #1e3050;border-radius:3px;margin-top:6px"></div>
+          <div style="width:100%;height:18px;background:#111c2d;border:1px solid #1e3050;border-radius:3px"></div>
+          <div style="width:40%;height:18px;background:#00d4c8;border-radius:3px;opacity:0.9;margin-top:2px"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Minimalista</h3>
+      <p>Clean e direto ao ponto. Sem distrações — foco total no formulário.</p>
+    </div>
+  </div>
+
+</div>
