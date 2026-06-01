@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Chargeback Shield AI">
+  <defs>
+    <linearGradient id="shieldGradient" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa" />
+      <stop offset="1" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0f172a" />
+  <path
+    d="M32 8 50 15v15c0 12.5-7.4 21.2-18 26-10.6-4.8-18-13.5-18-26V15l18-7Z"
+    fill="url(#shieldGradient)"
+  />
+  <path
+    d="M32 17 43 21.3v9.2c0 7.2-4.1 12.7-11 16.3-6.9-3.6-11-9.1-11-16.3v-9.2L32 17Z"
+    fill="#0f172a"
+    opacity=".9"
+  />
+  <path d="M25 32.3 30 37l10-12" fill="none" stroke="#93c5fd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
